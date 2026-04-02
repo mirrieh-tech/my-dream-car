@@ -1,0 +1,84 @@
+/* step 1:Define our colours palette /*
+:root{
+--dark-blue: #1E5A8E;
+--orange: #CC5500;
+--light-bg: #EBF3FC
+}
+/* step 2:Reset browers defaults */
+# {
+    margin:0;
+    padding:0;
+    box-sizing:borders box;
+}
+/* step 3:Syle the body #/
+body {
+font family:Arial,sans-serif;
+background-colour:var(--light-bg);
+}
+/* header styling /*
+header {
+background-colour: var(--dark-blue);
+colour:white;
+text-align:center;
+padding:40px; 20px
+}
+header h1 {
+font-size:36px;
+margin-bottom:10px;
+}
+header p {
+font-sizes:18px;
+}
+/* Main container */
+.container {
+    <h1 style="background-colour:rgb(0,0,255)>
+        max: width 900px;
+    margin:40px auto;
+    padding:0 20px;
+}
+.containers h2 {
+    text-align:centre;
+    font-size:28px;
+    color:rgb(32, 29, 201) var(--dark-blue);
+    margin bottom:30px;
+}
+/*car card styling */
+.car-card{
+    background-colour:white;
+    padding:30px;
+    margin-bottom:20px;
+    boarder-radius:10px;
+    border-left:5px solid var(--orange);
+    box-shadow:0 4px 10px rgba(0.0.0.0.1);
+}
+.car-card h3 {
+    colour:var(--dark-blue);
+    font-size:24px;
+    margin-bottom:10px;
+}
+.car-card p {
+    font-size:16px;
+    line-height:1.6;
+    margin-bottom:10px;
+}
+/* smooth transition effect */
+.car-card {
+    transition:all 0.3s ease;
+}
+/* Hover effect */
+.car-cards:hover {
+    transform:translateY(-5px);
+    box-shadow:0 8px rgba(0.0.0.0.15);
+}
+/* Footer styling */
+footer {
+  background-color: var(--dark-blue);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 14px;
+}
